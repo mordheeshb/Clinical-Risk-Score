@@ -1,0 +1,11 @@
+*.pyc
+__pycache__/
+db.sqlite3
+.vscode/
+.idea/
+*.log
+.env
+static/
+media/
+setup_project.py
+setup_data.py
